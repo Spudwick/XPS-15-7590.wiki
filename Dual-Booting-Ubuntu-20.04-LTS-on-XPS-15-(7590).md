@@ -7,6 +7,13 @@ This is done through the **Windows Update** section of the settings App.
 
 ![Windows Updater](https://github.com/Spudwick/XPS-15-7590/blob/main/wiki/windows-updater.png)
 
+## Disable Drive Encryption:
+
+Windows drive encryption needs to be turned off to install Ubuntu. This will reduce the security of your data in the case that your laptop is stolen, but unfortunately it is a requirement.
+It is turned off from within the `Device Encryption` tab in the Settings app. Click on **Turn Off** and confirm. The decryption process can take quite a while. The page should then look like below.
+
+![Windows Device Encryption](https://github.com/Spudwick/XPS-15-7590/blob/main/wiki/drive-encryption.png)
+
 ## Resize the Windows partition:
 We next need to resize the Windows partition to make space for Ubuntu to be installed. This is done through the **Create and format hard disk partitions** tool within Control Panel.
 Right click on the C: partition, probably the largest partition on the list, and select `Shrink Volume` as below.
@@ -40,7 +47,7 @@ Apply the BIOS changes and reboot into Windows (Safe Mode). Open up a Command Pr
 
 Reboot your laptop one more time and you should find Windows operating as before.
 
-## Create you Ubuntu Install Media:
+## Create your Ubuntu Install Media:
 
 Ubuntu's official guide to creating an install USB from within windows can be found [here](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview).
 
@@ -83,3 +90,7 @@ Your laptop should restart and boot into Ubuntu. Congratulations 😃
 By default, the last OS to be used will be booted. You can select manually by pressing **F12** when the Dell splash screen displays during the boot sequence.
 
 ![OS Selection](https://github.com/Spudwick/XPS-15-7590/blob/main/wiki/OS-selection.png)
+
+## Encountered Issues:
+
+1. OLED not dimmable in Ubuntu.
