@@ -62,15 +62,15 @@ I followed [estherjk's](https://gist.github.com/estherjk/86381ab10c0bb3a1a9046f7
 1. Select **I don't want to connect to a wi-fi network right now**.
 2. Select **Normal Installation**, **Install third-party software for graphics and Wi-Fi hardware and additional media formats** and **Configure Secure Boot** (also entering a password).
 
-![Ubuntu Install, Updates and Other Software]()
+![Ubuntu Install, Updates and Other Software](https://github.com/Spudwick/XPS-15-7590/blob/main/wiki/updates-and-software.png)
 
 3. Select **Install Ubuntu alongside Windows Boot Manager**.
 
-![Ubuntu Install, Installation Type]()
+![Ubuntu Install, Installation Type](https://github.com/Spudwick/XPS-15-7590/blob/main/wiki/installation-type.png)
 
 When you click **Install Now** you will get a warning pop-up explaining what changes will be made to the disk for the installation process. Confirm this and wait for the install to complete.
 
-![Ubuntu Install, Disk Changes]()
+![Ubuntu Install, Disk Changes](https://github.com/Spudwick/XPS-15-7590/blob/main/wiki/disk-changes.png)
 
 ## Configuring Secure Boot.
 
@@ -82,4 +82,4 @@ Your laptop should restart and boot into Ubuntu. Congratulations 😃
 
 By default, the last OS to be used will be booted. You can select manually by pressing **F12** when the Dell splash screen displays during the boot sequence.
 
-![OS Selection]()
+![OS Selection](https://github.com/Spudwick/XPS-15-7590/blob/main/wiki/OS-selection.png)
