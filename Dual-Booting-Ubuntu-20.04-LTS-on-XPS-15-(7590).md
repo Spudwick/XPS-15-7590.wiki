@@ -29,7 +29,7 @@ Windows is configured to boot into `Safe Mode` by typing the below into a termin
 Now reboot your laptop and press **F2** when the Dell splash screen appears. This will drop you in the BIOS.
 Navigate to `SATA Operation Mode` and change this to **AHCI**.
 
-![Setting BIOS to AHCI]()
+![Setting BIOS to AHCI](https://github.com/Spudwick/XPS-15-7590/blob/main/wiki/bios_ahci.png)
 
 You will get a warning when changing this option telling you that it could lead to issues booting the OS. Confirm the change.
 
