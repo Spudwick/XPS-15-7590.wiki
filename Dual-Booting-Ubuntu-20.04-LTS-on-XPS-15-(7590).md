@@ -1,3 +1,5 @@
+**First, a bit of a disclaimer:** I DON'T KNOW WHAT I'M DOING 😄 Dual booting your XPS 7590 will void your warranty and may lead to Dell refusing to support if something goes wrong latter down the line. Use your head and make your own decision about whether it is worth it! I don't take any responsibility for any issues that stem from following the below!
+
 This guide runs through how I dual booted my Dell XPS 15 (7590) Windows 10/Ubuntu 20.04 LTS. I found this [guide](https://gist.github.com/estherjk/86381ab10c0bb3a1a9046f7f64b6d1df) very helpful during the process.
 
 ## Ensure Windows is up-to-date:
