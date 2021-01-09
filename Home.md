@@ -1,1 +1,3 @@
-Welcome to the XPS-15-7590 wiki!
+Welcome to my Wiki for various things to do with the Dell XPS 15 laptop.
+
+# Contents:
